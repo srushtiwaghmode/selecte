@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+    <h1>hello DOM</h1>
+    <h1 class="classA"></h1>
+    <h1 >hello DOM</h1>
+    <h1 id="myid">hello DOM</h1>
+
+    <h3 class="classA">hello H3</h3>
+
+    <script>
+        //tag selector
+
+        let h1=document.getElementsByTagName("h1")[0];
+        console.log(h1);
+        h1.innerText="I am JS"
+
+        //class selector
+        let classSelector =document.getElementsByClassName("classA")
+        console.log(classSelector[1]);
+
+        //id selector
+        let myid =document.getElementById("myid")
+        console.log(myid);
+
+        //Quecry selector
+        let q =document.body.querySelectorAll("#Myid");
+        console.log("Queery selector");
+
+        console.log(q);
+    </script>
+</body>
+</html>
